@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html>
+	<head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+		
+		<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+		<meta http-equiv="Pragma" content="no-cache">
+		<meta http-equiv="Expires" content="0">
+		<title>不动产证书状态查询 </title>
+	</head>
+<style>
+	
+* {
+	margin: 0;
+	padding: 0;
+}
+
+html,
+body {
+	width: 100%;
+	height: 100%;
+}
+
+html {
+	font-size: 20px;
+}
+
+@media only screen and (min-width: 401px) {
+	html {
+		font-size: 25px !important;
+	}
+}
+
+@media only screen and (min-width: 428px) {
+	html {
+		font-size: 26.75px !important;
+	}
+}
+
+@media only screen and (min-width: 481px) {
+	html {
+		font-size: 30px !important;
+	}
+}
+
+@media only screen and (min-width: 569px) {
+	html {
+		font-size: 35px !important;
+	}
+}
+
+@media only screen and (min-width: 641px) {
+	html {
+		font-size: 40px !important;
+	}
+}
+
+.box {
+	width: auto;
+	height: auto;
+	position: absolute;
+	left: 0px;
+	right: 0px;
+	top: 0;
+	bottom: 0;
+}
+
+.bt {
+	width: auto;
+	position: absolute;
+	left: 0;
+	right: 0;
+	height: 2.5rem;
+	text-align: center;
+	background-color: #1b80d2;
+	color: white;
+	padding-top: 1.25rem;
+	top: 0;
+}
+
+.table {
+	width: auto;
+	height: auto;
+	position: absolute;
+	left: 0rem;
+	right: 0rem;
+	top: 3.75rem;
+	border: 0px solid #999;
+	bottom: 0rem;
+	margin-left: 0.5rem;
+	margin-right: 0.5rem;
+	margin-bottom: 3.1rem;
+}
+
+.thead th {
+	border: 0px solid #999;
+	height: 3.5rem;
+    font-size: 1rem;
+}
+.tbody tr td:nth-child(2) {
+    width: 25rem;
+}
+.tbody td {
+ height: 3.5rem;
+    padding: 0.5rem;
+    font-size: 1rem;
+}
+.tbody tr td:nth-child(2) {
+    width: 25rem;
+}
+.thead .zuo {
+	width: 7rem;
+	text-align: left
+}
+
+.tbody .zuo {
+	width: 7rem;
+	text-align: center;
+	background-color: WhiteSmoke;
+}
+.tbody .zuo1 {
+	width: 7rem;
+	text-align: center;
+	background-color: WhiteSmoke;
+	border-bottom:#939394 solid 2px;
+}
+
+.bottom-div {
+	width: auto;
+	position: fixed;
+	left: 0rem;
+	right: 0rem;
+	height: 3rem;
+	text-align: center;
+	background-color: WhiteSmoke;
+	color: white;
+	bottom:0;
+	font-size: 2rem;
+	
+}
+
+
+.bottom-div a {
+	float: left;
+	width: 50%;
+	height: 3rem;
+}
+.zuoJT{
+	color: black;
+    text-decoration: none;
+}
+.youJT{
+	color: 	LightGrey;
+}
+.shuz{
+	word-break:break-all;
+	word-wrap:break-word;
+	border-right:#939394 solid 2px;
+}
+.dyztcls{
+	word-break:break-all;
+	word-wrap:break-word;
+	border-right:#939394 solid 2px;
+	border-bottom:#939394 solid 2px;
+}
+#BZDZ{
+	word-break:break-all;
+	word-wrap:break-word;
+	border-right:#939394 solid 2px;
+	border-bottom:#939394 solid 2px;
+}
+
+#BZDZBM{
+	word-break:break-all;
+	word-wrap:break-word;
+	border-right:#939394 solid 2px;
+	border-bottom:#939394 solid 2px;
+}
+
+
+</style>
+	<body>
+		<div class="box" data-doubao-translate-traverse-mark="1">
+			<h4 class="bt" data-doubao-translate-traverse-mark="1">不动产证书状态查询</h4>
+			<table border="" cellspacing="" cellpadding="" class="table" data-doubao-translate-traverse-mark="1">
+				<thead class="thead" data-doubao-translate-traverse-mark="1">
+					<tr data-doubao-translate-traverse-mark="1">
+						<th class="zuo" data-doubao-translate-traverse-mark="1">查询结果：</th>
+						<th data-doubao-translate-traverse-mark="1"></th>
+					</tr>
+				</thead>
+				<tbody class="tbody" data-doubao-translate-traverse-mark="1">
+					<tr data-doubao-translate-traverse-mark="1">
+						<td class="zuo" data-doubao-translate-traverse-mark="1">不动产单元号</td>
+						<td class="shuz" id="BDCDYH" data-doubao-translate-traverse-mark="1">420103******GB000*******0021</td>
+					</tr>
+					<tr data-doubao-translate-traverse-mark="1">
+                        <td class="zuo1" data-doubao-translate-traverse-mark="1">证书状态</td>
+                        <td class="dyztcls" id="ZSZT" data-doubao-translate-traverse-mark="1">有效</td>
+                    </tr>
+<!--					<tr>
+						<td class="zuo">权证号</td>
+						<td id="BDCQZH"></td>
+					</tr>	-->				
+					<tr data-doubao-translate-traverse-mark="1">
+						<td class="zuo1" data-doubao-translate-traverse-mark="1">抵押状态</td>
+						<td class="dyztcls" id="DYZT" data-doubao-translate-traverse-mark="1">抵押</td>
+					</tr>
+					<tr data-doubao-translate-traverse-mark="1">
+						<td class="zuo1" data-doubao-translate-traverse-mark="1">居住权设置状态</td>
+						<td class="dyztcls" id="JZQSZZT" data-doubao-translate-traverse-mark="1">未设置</td>
+					</tr>
+					<tr class="BZDZTR" style="display: none;" data-doubao-translate-traverse-mark="1">
+						<td class="zuo1" data-doubao-translate-traverse-mark="1">标准地址</td>
+						<td id="BZDZ" data-doubao-translate-traverse-mark="1"></td>
+					</tr>
+					<tr class="BZDZBMTR" style="display: none;" data-doubao-translate-traverse-mark="1">
+						<td class="zuo1" data-doubao-translate-traverse-mark="1">标准地址编码</td>
+						<td id="BZDZBM" data-doubao-translate-traverse-mark="1"></td>
+					</tr>
+<!--					<tr>
+						<td class="zuo">异议状态</td>
+						<td  id="YYZT"></td>
+					</tr>-->
+					
+				</tbody>
+			</table>
+		</div>
+	</body>
+</html>
